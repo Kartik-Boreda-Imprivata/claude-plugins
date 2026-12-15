@@ -63,7 +63,7 @@ Leftovers `uninstall` does not delete:
 
 ## phase-cost
 
-Opens a "Cost by phase" pane at session start (reopen with `/phase-cost`). Each model step's cost is attributed to the phase its tool calls signal, using skill names, Plan mode, edit/write tools, `gh`/`git push`/test/build commands. A step with no signal stays in the current phase. Cost is read from `$.session.usage()`, so the total reconciles with `/cost`.
+Shows a "Cost by phase" pane on demand: run `/phase-cost` or click **Cost** in the `usage-band` band. The pane docks beside the transcript only in the fullscreen layout (`"tui": "fullscreen"` in `settings.json`, 110+ columns); otherwise it opens above the prompt. A plugin cannot set that for you. Each model step's cost is attributed to the phase its tool calls signal, using skill names, Plan mode, edit/write tools, `gh`/`git push`/test/build commands. A step with no signal stays in the current phase. Cost is read from `$.session.usage()`, so the total reconciles with `/cost`.
 
 Phase rules live in [`phase-cost/hooks/classify.ts`](phase-cost/hooks/classify.ts).
 

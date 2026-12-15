@@ -53,7 +53,6 @@ export const register: Register = on => {
     try {
       await sync($)
     } catch {}
-    void $.ui.open({ id: PANE, title: 'Cost by phase' })
     return next(e)
   })
 
