@@ -7,11 +7,11 @@ Claude Code mods (plugins made of a hooks module) that put session cost and usag
 | [`phase-cost`](phase-cost) | A pane showing session cost and tool calls per work phase (Planning, Implementation, Validation, PR) and per tool. Command: `/phase-cost`. |
 | [`usage-band`](usage-band) | A band above the prompt: prompt-cache countdown and rewrite cost, 5h/7d limits, tokens and session cost. Commands: `/kb`, `/handoff`. |
 
-Both are listed in one marketplace, [`kartik-mods`](.claude-plugin/marketplace.json), so the install, update and remove steps are the same for each. Replace `<mod>` with `phase-cost` or `usage-band`.
+Both are listed in one marketplace, [`kartik-boreda-mods`](.claude-plugin/marketplace.json), so the install, update and remove steps are the same for each. Replace `<mod>` with `phase-cost` or `usage-band`.
 
 ## Install
 
-The `kartik-mods` marketplace only shows up after you add it; installing is two steps. Add the marketplace once:
+The `kartik-boreda-mods` marketplace only shows up after you add it; installing is two steps. Add the marketplace once:
 
 ```bash
 claude plugin marketplace add Kartik-Boreda-Imprivata/claude-plugins
@@ -20,7 +20,7 @@ claude plugin marketplace add Kartik-Boreda-Imprivata/claude-plugins
 Then install a mod (`-s user` loads it in every session):
 
 ```bash
-claude plugin install <mod>@kartik-mods -s user
+claude plugin install <mod>@kartik-boreda-mods -s user
 ```
 
 Or in one line from the prompt of a terminal session (answer `y` to add the marketplace, then pick a scope):
@@ -40,8 +40,8 @@ Check with `claude plugin marketplace list` and `claude plugin list`.
 Bump `version` in the mod's `.claude-plugin/plugin.json`, push, then:
 
 ```bash
-claude plugin marketplace update kartik-mods
-claude plugin update <mod>@kartik-mods
+claude plugin marketplace update kartik-boreda-mods
+claude plugin update <mod>@kartik-boreda-mods
 ```
 
 Restart the session to apply.
@@ -49,10 +49,10 @@ Restart the session to apply.
 ## Remove
 
 ```bash
-claude plugin uninstall <mod>@kartik-mods
+claude plugin uninstall <mod>@kartik-boreda-mods
 ```
 
-To drop both mods and the marketplace entry: `claude plugin marketplace remove kartik-mods`.
+To drop both mods and the marketplace entry: `claude plugin marketplace remove kartik-boreda-mods`.
 
 Leftovers `uninstall` does not delete:
 

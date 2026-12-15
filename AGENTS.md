@@ -5,7 +5,7 @@ Monorepo of Claude Code mods. See [README.md](README.md) for what each does and 
 ## Layout
 
 ```
-.claude-plugin/marketplace.json   marketplace "kartik-mods"; one entry per mod, relative `source`
+.claude-plugin/marketplace.json   marketplace "kartik-boreda-mods"; one entry per mod, relative `source`
 <mod>/.claude-plugin/plugin.json  manifest (name, version, "types")
 <mod>/hooks/hooks.json            { "modules": ["./register.*"] }
 <mod>/hooks/register.*            the mod: `export const register = on => { ... }`
